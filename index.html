@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Challenge Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Health Challenge Tracker</h1>
+        <div class="task-container">
+            <div class="task">
+                <h2>Exercise</h2>
+                <input type="number" id="exercise-input" placeholder="Minutes">
+                <button onclick="addExercise()">Add</button>
+                <button onclick="clearExercise()">Clear</button>
+                <p id="exercise-total">Total: 0 minutes</p>
+            </div>
+            <div class="task">
+                <h2>Water Intake</h2>
+                <input type="number" id="water-input" placeholder="Cups">
+                <button onclick="addWater()">Add</button>
+                <button onclick="clearWater()">Clear</button>
+                <p id="water-total">Total: 0 cups</p>
+            </div>
+            <div class="task">
+                <h2>Sleep</h2>
+                <input type="number" id="sleep-input" placeholder="Hours">
+                <button onclick="addSleep()">Add</button>
+                <button onclick="clearSleep()">Clear</button>
+                <p id="sleep-total">Total: 0 hours</p>
+            </div>
+        </div>
+        <div class="result">
+            <h2>Overall Progress</h2>
+            <p id="progress-result">Progress: 0%</p>
+        </div>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+</html>
